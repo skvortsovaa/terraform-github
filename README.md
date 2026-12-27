@@ -1,5 +1,20 @@
 # Terraform GitHub Lab
 
+Infrastructure-as-code exercise demonstrating declarative management of GitHub repository resources using Terraform.
+
+**Stack:** Terraform · GitHub provider · HCL
+
+- Public repository provisioning.
+- Main branch protection with required review.
+- Collaborator configuration and an initially disabled webhook.
+- Terraform variables, lock file and sample configuration.
+
+## Safety and scope
+
+This is a lab configuration. **Do not run `terraform apply` against your account without reviewing the plan:** it creates resources and changes access settings. Do not commit credentials, state, saved plans or real variable values.
+
+## Подробная документация (RU)
+
 Практическая работа № 13. Инфраструктура как код.
 
 Проект предназначен для управления ресурсами GitHub
